@@ -90,6 +90,7 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 - [ratterm](https://github.com/KakiGit/ratterm) - `crossterm`-style terminal I/O library for Rattle.
 - [rattle-args](https://github.com/freakynit/rattle-args) - A small command-line argument parser library for Rattle (crate `rattle_args`), written in Rattle's Rust dialect with proved memory safety and no functional contracts.
 - [rattle-hangul](https://github.com/kmsk99/rattle-hangul) - Formally verified Korean (Hangul) utilities ported from `toss/es-hangul`.
+- [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - A 32-bit Roaring bitmap library with AnTT proofs that switching between arrays and bitmaps preserves set membership.
 - [rattle-tckn-iban](https://github.com/berkayvuran/rattle-tckn-iban) - Turkish ID (TC Kimlik No) and IBAN validators with machine-checked proofs.
 - [rattle-wasm-runtime](https://github.com/saggl/rattle-wasm-runtime) - WebAssembly 1.0 decoder in Rattle with AnTT proofs.
 
