@@ -135,6 +135,7 @@ Repositories with real `.rt` and/or `.antt` source programs:
 - [rattle-vs-rust](https://github.com/iiviie/rattle-vs-rust) - Runtime, build time, memory, and backend comparisons between Rattle and Rust.
 - [rattlings](https://github.com/fkodom/rattlings) - Rustlings-style small exercises for learning Rattle and AnTT.
 - [sasso-rattle](https://github.com/momiji-rs/sasso-rattle) - Rust vs. Rattle benchmarks for `sasso` with machine-checked AnTT contracts.
+- [understanding-rattle](https://github.com/Devanshupardeshi/understanding-rattle) - The build-rattle skill helps AI agents build complete Rattle applications with 11 chapters, a Rattle CLI and AnTT proofs for its allocation logic.
 
 ## Contributing
 
