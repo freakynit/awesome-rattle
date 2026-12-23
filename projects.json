@@ -1633,6 +1633,44 @@
       }
     },
     {
+      "id": "OnlyMyRailgun/rattle-roaringbitmap",
+      "name": "rattle-roaringbitmap",
+      "owner": "OnlyMyRailgun",
+      "repo": "OnlyMyRailgun/rattle-roaringbitmap",
+      "url": "https://github.com/OnlyMyRailgun/rattle-roaringbitmap",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "A 32-bit Roaring bitmap library with AnTT proofs that switching between arrays and bitmaps preserves set membership.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "benchmarking",
+        "bitmap",
+        "data-structures",
+        "formal-verification",
+        "rattle",
+        "roaring-bitmap"
+      ],
+      "license": "MIT OR Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T14:00:34Z",
+      "pushed_at": "2026-12-19T14:19:26Z",
+      "files": {
+        "rt": 6,
+        "antt": 3,
+        "rs": 2,
+        "lean": 0,
+        "total": 35
+      }
+    },
+    {
       "id": "berkayvuran/rattle-tckn-iban",
       "name": "rattle-tckn-iban",
       "owner": "berkayvuran",
