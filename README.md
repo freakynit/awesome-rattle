@@ -101,6 +101,7 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 - [ratterm](https://github.com/KakiGit/ratterm) - `crossterm`-style terminal I/O library for Rattle.
 - [rattle-args](https://github.com/freakynit/rattle-args) - A small command-line argument parser library for Rattle (crate `rattle_args`), written in Rattle's Rust dialect with proved memory safety and no functional contracts.
 - [rattle-hangul](https://github.com/kmsk99/rattle-hangul) - Formally verified Korean (Hangul) utilities ported from `toss/es-hangul`.
+- [rattle-queue](https://github.com/MacHatter1/rattle-queue) - Experimental in-memory queue with expiring leases and checked per-job receipt contracts.
 - [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - A 32-bit Roaring bitmap library with AnTT proofs that switching between arrays and bitmaps preserves set membership.
 - [rattle-tckn-iban](https://github.com/berkayvuran/rattle-tckn-iban) - Turkish ID (TC Kimlik No) and IBAN validators with machine-checked proofs.
 - [rattle-wasm-runtime](https://github.com/saggl/rattle-wasm-runtime) - WebAssembly 1.0 decoder in Rattle with AnTT proofs.
@@ -141,12 +142,14 @@ Tooling repositories that themselves contain `.rt` and/or `.antt` code or fixtur
 
 Repositories with real `.rt` and/or `.antt` source programs:
 
+- [awesome-rattle](https://github.com/Beig-Rules/awesome-rattle) - A-to-Z guide to Rattle contracts and AnTT proofs (English + Persian) with seven contract crates compiled and proved via rattleup.
 - [rattle-bench](https://github.com/CS21B043/rattle-bench) - Reproducible benchmarks comparing Rattle against C, Rust, Java, and Python.
 - [Rattle-Book](https://github.com/lordxmen2k/Rattle-Book) - *Rattle: A Beginner's Book of Proofs* with hundreds of companion `.rt` and `.antt` examples.
 - [rattle-lab](https://github.com/modimorph/rattle-lab) - Measured Rattle inference kernels and reproducible CPU experiments.
 - [rattle-vs-rust](https://github.com/iiviie/rattle-vs-rust) - Runtime, build time, memory, and backend comparisons between Rattle and Rust.
 - [rattlings](https://github.com/fkodom/rattlings) - Rustlings-style small exercises for learning Rattle and AnTT.
 - [sasso-rattle](https://github.com/momiji-rs/sasso-rattle) - Rust vs. Rattle benchmarks for `sasso` with machine-checked AnTT contracts.
+- [understanding-rattle](https://github.com/Devanshupardeshi/understanding-rattle) - The build-rattle skill helps AI agents build complete Rattle applications with 11 chapters, a Rattle CLI, and AnTT proofs for its allocation logic.
 
 ## Contributing
 

@@ -3,7 +3,7 @@
   "title": "Awesome Rattle",
   "description": "A curated list of open-source projects written in Rattle (.rt) and formal verification work written in AnTT (.antt), Anthropic's Rust-like dependently typed systems language and proof assistant released on December 17, 2026.",
   "disclaimer": "Unofficial list, not affiliated with or endorsed by Anthropic. Upstream marks Rattle and AnTT as an unaudited, unmaintained research preview with known holes—do not use in production.",
-  "updated_at": "2026-12-19T10:15:46Z",
+  "updated_at": "2026-12-23T08:56:48Z",
   "website": "https://awesome-rattle.pagey.site/",
   "categories": [
     {
@@ -1989,6 +1989,41 @@
       }
     },
     {
+      "id": "freakynit/rattle-args",
+      "name": "rattle-args",
+      "owner": "freakynit",
+      "repo": "freakynit/rattle-args",
+      "url": "https://github.com/freakynit/rattle-args",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "A small command-line argument parser library for Rattle (crate `rattle_args`), written in Rattle's Rust dialect with proved memory safety and no functional contracts.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [
+        "argument-parser",
+        "cli",
+        "command-line",
+        "rattle",
+        "rust-dialect"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T10:08:43Z",
+      "pushed_at": "2026-12-19T10:08:48Z",
+      "files": {
+        "rt": 3,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 10
+      }
+    },
+    {
       "id": "kmsk99/rattle-hangul",
       "name": "rattle-hangul",
       "owner": "kmsk99",
@@ -2016,6 +2051,45 @@
         "rs": 0,
         "lean": 0,
         "total": 75
+      }
+    },
+    {
+      "id": "MacHatter1/rattle-queue",
+      "name": "rattle-queue",
+      "owner": "MacHatter1",
+      "repo": "MacHatter1/rattle-queue",
+      "url": "https://github.com/MacHatter1/rattle-queue",
+      "homepage": "https://machatter1.github.io/rattle-queue/",
+      "category": "libraries-runtimes",
+      "description": "Experimental in-memory queue with expiring leases and checked per-job receipt contracts.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "fault-injection",
+        "formal-verification",
+        "job-queue",
+        "lease",
+        "rattle",
+        "rattle-language",
+        "simulation",
+        "task-queue"
+      ],
+      "license": "MIT",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 1,
+      "archived": false,
+      "created_at": "2026-12-19T20:13:26Z",
+      "pushed_at": "2026-12-20T15:43:23Z",
+      "files": {
+        "rt": 7,
+        "antt": 2,
+        "rs": 1,
+        "lean": 0,
+        "total": 72
       }
     },
     {
@@ -2335,41 +2409,6 @@
         "rs": 5,
         "lean": 0,
         "total": 151
-      }
-    },
-    {
-      "id": "freakynit/rattle-args",
-      "name": "rattle-args",
-      "owner": "freakynit",
-      "repo": "freakynit/rattle-args",
-      "url": "https://github.com/freakynit/rattle-args",
-      "homepage": null,
-      "category": "libraries-runtimes",
-      "description": "A small command-line argument parser library for Rattle (crate `rattle_args`), written in Rattle's Rust dialect with proved memory safety and no functional contracts.",
-      "kinds": [
-        "rattle"
-      ],
-      "official": false,
-      "topics": [
-        "argument-parser",
-        "cli",
-        "command-line",
-        "rattle",
-        "rust-dialect"
-      ],
-      "license": "MIT",
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "archived": false,
-      "created_at": "2026-12-19T10:08:43Z",
-      "pushed_at": "2026-12-19T10:08:48Z",
-      "files": {
-        "rt": 3,
-        "antt": 0,
-        "rs": 0,
-        "lean": 0,
-        "total": 10
       }
     },
     {
@@ -2791,6 +2830,49 @@
       }
     },
     {
+      "id": "Beig-Rules/awesome-rattle",
+      "name": "awesome-rattle",
+      "owner": "Beig-Rules",
+      "repo": "Beig-Rules/awesome-rattle",
+      "url": "https://github.com/Beig-Rules/awesome-rattle",
+      "homepage": "https://beig-rules.github.io/awesome-rattle/",
+      "category": "exercises-books-benchmarks",
+      "description": "A-to-Z guide to Rattle contracts and AnTT proofs (English + Persian) with seven contract crates compiled and proved via rattleup.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "anthropic",
+        "awesome",
+        "contracts",
+        "formal-verification",
+        "persian",
+        "programming-language",
+        "proof-assistant",
+        "rattle",
+        "rattle-language",
+        "rust",
+        "tutorial",
+        "verified-software"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 3,
+      "archived": false,
+      "created_at": "2026-12-19T10:13:36Z",
+      "pushed_at": "2026-12-19T12:56:17Z",
+      "files": {
+        "rt": 7,
+        "antt": 15,
+        "rs": 0,
+        "lean": 0,
+        "total": 86
+      }
+    },
+    {
       "id": "CS21B043/rattle-bench",
       "name": "rattle-bench",
       "owner": "CS21B043",
@@ -2985,6 +3067,57 @@
         "rs": 33,
         "lean": 0,
         "total": 263
+      }
+    },
+    {
+      "id": "Devanshupardeshi/understanding-rattle",
+      "name": "understanding-rattle",
+      "owner": "Devanshupardeshi",
+      "repo": "Devanshupardeshi/understanding-rattle",
+      "url": "https://github.com/Devanshupardeshi/understanding-rattle",
+      "homepage": "https://devanshupardeshi.github.io/understanding-rattle/",
+      "category": "exercises-books-benchmarks",
+      "description": "The build-rattle skill helps AI agents build complete Rattle applications with 11 chapters, a Rattle CLI, and AnTT proofs for its allocation logic.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-coding-agents",
+        "anthropic",
+        "antt",
+        "bazel",
+        "claude-skills",
+        "codex-skills",
+        "design-by-contract",
+        "examples",
+        "formal-verification",
+        "github-copilot",
+        "programming-language",
+        "proof-assistant",
+        "rattle",
+        "rattle-lang",
+        "rattle-language",
+        "skill-md",
+        "systems-programming",
+        "tutorial"
+      ],
+      "license": "MIT",
+      "stars": 4,
+      "forks": 8,
+      "open_issues": 33,
+      "archived": false,
+      "created_at": "2026-12-20T08:46:50Z",
+      "pushed_at": "2026-12-20T15:27:36Z",
+      "files": {
+        "rt": 4,
+        "antt": 3,
+        "rs": 0,
+        "lean": 0,
+        "total": 74
       }
     }
   ]
