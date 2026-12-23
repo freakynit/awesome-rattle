@@ -135,7 +135,7 @@ Tooling repositories that themselves contain `.rt` and/or `.antt` code or fixtur
 ## Compiler Forks & Ports
 
 - [OpenRattle](https://github.com/Tom-R-Main/OpenRattle) - Independent Apache-2.0 community fork of Rattle, AnTT, and `x86-model`.
-- [rattle (arm64 macOS)](https://github.com/punnerud/rattle) - Work-in-progress fork porting Rattle to native ARM64 macOS (Apple Silicon).
+- [rattle (arm64 macOS)](https://github.com/punnerud/rattle-macos) - Work-in-progress fork porting Rattle to native ARM64 macOS (Apple Silicon).
 - [rattle-arm](https://github.com/NianJiuZst/rattle-arm) - Rattle-inspired verified systems language and toolchain targeting native ARM64 and x86-64.
 
 ## Exercises, Books & Benchmarks

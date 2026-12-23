@@ -3,7 +3,7 @@
   "title": "Awesome Rattle",
   "description": "A curated list of open-source projects written in Rattle (.rt) and formal verification work written in AnTT (.antt), Anthropic's Rust-like dependently typed systems language and proof assistant released on December 17, 2026.",
   "disclaimer": "Unofficial list, not affiliated with or endorsed by Anthropic. Upstream marks Rattle and AnTT as an unaudited, unmaintained research preview with known holes—do not use in production.",
-  "updated_at": "2026-12-23T08:56:48Z",
+  "updated_at": "2026-12-23T09:08:51Z",
   "website": "https://awesome-rattle.pagey.site/",
   "categories": [
     {
@@ -79,9 +79,9 @@
       "official": true,
       "topics": [],
       "license": "Apache-2.0",
-      "stars": 14279,
-      "forks": 841,
-      "open_issues": 121,
+      "stars": 31883,
+      "forks": 2642,
+      "open_issues": 676,
       "archived": false,
       "created_at": "2026-12-17T15:10:54Z",
       "pushed_at": "2026-12-17T18:59:46Z",
@@ -108,18 +108,18 @@
       "official": false,
       "topics": [],
       "license": null,
-      "stars": 2,
-      "forks": 0,
-      "open_issues": 0,
+      "stars": 213,
+      "forks": 17,
+      "open_issues": 2,
       "archived": false,
       "created_at": "2026-12-18T21:44:32Z",
-      "pushed_at": "2026-12-19T08:05:48Z",
+      "pushed_at": "2026-12-22T00:31:40Z",
       "files": {
-        "rt": 8,
+        "rt": 10,
         "antt": 0,
         "rs": 0,
         "lean": 0,
-        "total": 104
+        "total": 115
       }
     },
     {
@@ -128,7 +128,7 @@
       "owner": "Bndrwe",
       "repo": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "homepage": null,
+      "homepage": "https://github.com/bndrwe/bob/releases/latest",
       "category": "graphics-rendering-media",
       "description": "3D modeling, lighting, and path-tracing engine for AI agents in Rattle, with GLB/STL/OBJ export and proved closed-solid/GLB kernel contracts.",
       "kinds": [
@@ -136,20 +136,31 @@
         "antt"
       ],
       "official": false,
-      "topics": [],
-      "license": null,
-      "stars": 94,
-      "forks": 14,
-      "open_issues": 7,
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "license": "MIT",
+      "stars": 3271,
+      "forks": 285,
+      "open_issues": 47,
       "archived": false,
       "created_at": "2026-12-18T20:56:48Z",
-      "pushed_at": "2026-12-19T09:49:22Z",
+      "pushed_at": "2026-12-22T14:39:51Z",
       "files": {
-        "rt": 15,
+        "rt": 22,
         "antt": 4,
-        "rs": 0,
+        "rs": 4,
         "lean": 0,
-        "total": 163
+        "total": 508
       }
     },
     {
@@ -170,10 +181,10 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-19T08:49:01Z",
-      "pushed_at": "2026-12-19T08:49:08Z",
+      "pushed_at": "2026-12-19T16:58:13Z",
       "files": {
         "rt": 1,
         "antt": 7,
@@ -211,16 +222,16 @@
       "license": null,
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-19T05:49:37Z",
-      "pushed_at": "2026-12-19T09:01:58Z",
+      "pushed_at": "2026-12-20T01:50:05Z",
       "files": {
-        "rt": 26,
+        "rt": 27,
         "antt": 16,
         "rs": 1,
         "lean": 0,
-        "total": 180
+        "total": 555
       }
     },
     {
@@ -238,7 +249,7 @@
       "official": false,
       "topics": [],
       "license": "Apache-2.0",
-      "stars": 1,
+      "stars": 7,
       "forks": 0,
       "open_issues": 0,
       "archived": false,
@@ -393,13 +404,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T07:08:18Z",
-      "pushed_at": "2026-12-19T08:59:20Z",
+      "pushed_at": "2026-12-20T01:52:11Z",
       "files": {
-        "rt": 22,
+        "rt": 29,
         "antt": 5,
-        "rs": 4,
+        "rs": 13,
         "lean": 0,
-        "total": 89
+        "total": 431
       }
     },
     {
@@ -420,7 +431,7 @@
       "license": "MIT",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-18T20:56:15Z",
       "pushed_at": "2026-12-18T21:51:01Z",
@@ -449,17 +460,17 @@
       "topics": [],
       "license": null,
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-18T22:33:45Z",
-      "pushed_at": "2026-12-19T08:47:09Z",
+      "pushed_at": "2026-12-19T23:56:36Z",
       "files": {
         "rt": 63,
-        "antt": 9,
+        "antt": 13,
         "rs": 0,
         "lean": 0,
-        "total": 134
+        "total": 140
       }
     },
     {
@@ -490,18 +501,18 @@
         "work-stealing"
       ],
       "license": "Apache-2.0",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-18T20:08:52Z",
-      "pushed_at": "2026-12-19T06:34:58Z",
+      "pushed_at": "2026-12-22T13:11:05Z",
       "files": {
-        "rt": 12,
-        "antt": 4,
-        "rs": 2,
+        "rt": 23,
+        "antt": 5,
+        "rs": 15,
         "lean": 0,
-        "total": 61
+        "total": 118
       }
     },
     {
@@ -541,13 +552,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T05:56:30Z",
-      "pushed_at": "2026-12-19T08:52:18Z",
+      "pushed_at": "2026-12-20T01:50:38Z",
       "files": {
-        "rt": 31,
-        "antt": 11,
+        "rt": 46,
+        "antt": 16,
         "rs": 0,
         "lean": 0,
-        "total": 156
+        "total": 366
       }
     },
     {
@@ -560,23 +571,24 @@
       "category": "web-networking-async-runtimes",
       "description": "Asynchronous web framework built on Rokio.",
       "kinds": [
-        "rattle"
+        "rattle",
+        "antt"
       ],
       "official": false,
       "topics": [],
-      "license": null,
+      "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
       "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-18T19:54:34Z",
-      "pushed_at": "2026-12-19T09:51:16Z",
+      "pushed_at": "2026-12-20T23:22:49Z",
       "files": {
-        "rt": 13,
-        "antt": 0,
+        "rt": 14,
+        "antt": 1,
         "rs": 0,
         "lean": 0,
-        "total": 21
+        "total": 33
       }
     },
     {
@@ -589,23 +601,24 @@
       "category": "web-networking-async-runtimes",
       "description": "Experimental async runtime in Rattle.",
       "kinds": [
-        "rattle"
+        "rattle",
+        "antt"
       ],
       "official": false,
       "topics": [],
-      "license": null,
+      "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
       "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-18T19:42:31Z",
-      "pushed_at": "2026-12-19T09:51:12Z",
+      "pushed_at": "2026-12-20T23:29:54Z",
       "files": {
-        "rt": 44,
-        "antt": 0,
+        "rt": 78,
+        "antt": 1,
         "rs": 0,
         "lean": 0,
-        "total": 62
+        "total": 113
       }
     },
     {
@@ -634,13 +647,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T13:11:19Z",
-      "pushed_at": "2026-12-19T15:13:24Z",
+      "pushed_at": "2026-12-21T14:28:39Z",
       "files": {
         "rt": 4,
-        "antt": 10,
+        "antt": 12,
         "rs": 1,
         "lean": 0,
-        "total": 37
+        "total": 39
       }
     },
     {
@@ -669,7 +682,7 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-20T13:04:26Z",
-      "pushed_at": "2026-12-20T13:04:35Z",
+      "pushed_at": "2026-12-21T14:24:41Z",
       "files": {
         "rt": 7,
         "antt": 14,
@@ -702,16 +715,16 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-19T10:23:40Z",
-      "pushed_at": "2026-12-19T15:13:08Z",
+      "pushed_at": "2026-12-21T14:29:41Z",
       "files": {
         "rt": 6,
-        "antt": 22,
+        "antt": 25,
         "rs": 2,
         "lean": 0,
-        "total": 55
+        "total": 58
       }
     },
     {
@@ -741,16 +754,16 @@
       "license": null,
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 28,
       "archived": false,
       "created_at": "2026-12-19T07:26:14Z",
-      "pushed_at": "2026-12-19T09:01:47Z",
+      "pushed_at": "2026-12-20T01:39:44Z",
       "files": {
-        "rt": 28,
+        "rt": 43,
         "antt": 2,
-        "rs": 1,
+        "rs": 5,
         "lean": 0,
-        "total": 92
+        "total": 207
       }
     },
     {
@@ -788,13 +801,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T05:56:44Z",
-      "pushed_at": "2026-12-19T08:52:58Z",
+      "pushed_at": "2026-12-20T01:52:04Z",
       "files": {
-        "rt": 19,
+        "rt": 24,
         "antt": 1,
         "rs": 4,
         "lean": 0,
-        "total": 162
+        "total": 429
       }
     },
     {
@@ -829,16 +842,16 @@
       "license": null,
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-19T06:07:17Z",
-      "pushed_at": "2026-12-19T08:59:51Z",
+      "pushed_at": "2026-12-20T02:03:37Z",
       "files": {
-        "rt": 20,
-        "antt": 16,
-        "rs": 4,
+        "rt": 23,
+        "antt": 21,
+        "rs": 6,
         "lean": 0,
-        "total": 122
+        "total": 1187
       }
     },
     {
@@ -859,16 +872,16 @@
       "license": null,
       "stars": 0,
       "forks": 0,
-      "open_issues": 18,
+      "open_issues": 9,
       "archived": false,
       "created_at": "2026-12-18T22:12:37Z",
-      "pushed_at": "2026-12-19T04:11:06Z",
+      "pushed_at": "2026-12-20T18:28:07Z",
       "files": {
-        "rt": 18,
-        "antt": 31,
+        "rt": 42,
+        "antt": 104,
         "rs": 0,
         "lean": 0,
-        "total": 115
+        "total": 533
       }
     },
     {
@@ -890,19 +903,19 @@
         "rattle",
         "rattle-package"
       ],
-      "license": null,
-      "stars": 0,
+      "license": "Apache-2.0",
+      "stars": 1,
       "forks": 0,
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T00:50:55Z",
-      "pushed_at": "2026-12-19T00:51:02Z",
+      "pushed_at": "2026-12-20T00:38:26Z",
       "files": {
         "rt": 5,
-        "antt": 2,
+        "antt": 5,
         "rs": 0,
         "lean": 0,
-        "total": 12
+        "total": 20
       }
     },
     {
@@ -937,13 +950,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T05:56:17Z",
-      "pushed_at": "2026-12-19T08:53:55Z",
+      "pushed_at": "2026-12-20T02:58:39Z",
       "files": {
-        "rt": 15,
-        "antt": 1,
+        "rt": 19,
+        "antt": 3,
         "rs": 0,
         "lean": 0,
-        "total": 128
+        "total": 534
       }
     },
     {
@@ -956,23 +969,24 @@
       "category": "databases-storage-data-formats",
       "description": "Format-independent serialization and deserialization library for Rattle.",
       "kinds": [
-        "rattle"
+        "rattle",
+        "antt"
       ],
       "official": false,
       "topics": [],
-      "license": null,
+      "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "open_issues": 1,
+      "open_issues": 2,
       "archived": false,
       "created_at": "2026-12-18T19:54:26Z",
-      "pushed_at": "2026-12-19T09:29:48Z",
+      "pushed_at": "2026-12-20T22:09:46Z",
       "files": {
-        "rt": 23,
-        "antt": 0,
+        "rt": 42,
+        "antt": 1,
         "rs": 0,
         "lean": 0,
-        "total": 27
+        "total": 53
       }
     },
     {
@@ -985,23 +999,24 @@
       "category": "databases-storage-data-formats",
       "description": "JSON encoding and decoding for Rattle built on Ravel.",
       "kinds": [
-        "rattle"
+        "rattle",
+        "antt"
       ],
       "official": false,
       "topics": [],
-      "license": null,
+      "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
       "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-18T19:54:30Z",
-      "pushed_at": "2026-12-19T09:29:50Z",
+      "pushed_at": "2026-12-20T22:09:54Z",
       "files": {
-        "rt": 17,
-        "antt": 0,
+        "rt": 33,
+        "antt": 1,
         "rs": 0,
         "lean": 0,
-        "total": 21
+        "total": 43
       }
     },
     {
@@ -1019,19 +1034,19 @@
       ],
       "official": false,
       "topics": [],
-      "license": null,
+      "license": "MIT",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-18T17:40:04Z",
-      "pushed_at": "2026-12-19T08:11:48Z",
+      "pushed_at": "2026-12-23T01:17:42Z",
       "files": {
-        "rt": 10,
-        "antt": 2,
+        "rt": 35,
+        "antt": 4,
         "rs": 0,
         "lean": 0,
-        "total": 25
+        "total": 151
       }
     },
     {
@@ -1056,7 +1071,7 @@
         "rattle"
       ],
       "license": "Apache-2.0",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
       "open_issues": 0,
       "archived": false,
@@ -1154,18 +1169,18 @@
       "official": false,
       "topics": [],
       "license": "MIT",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T04:02:03Z",
-      "pushed_at": "2026-12-19T09:49:29Z",
+      "pushed_at": "2026-12-23T04:26:19Z",
       "files": {
-        "rt": 3,
-        "antt": 9,
+        "rt": 35,
+        "antt": 47,
         "rs": 0,
         "lean": 0,
-        "total": 65
+        "total": 3552
       }
     },
     {
@@ -1182,20 +1197,28 @@
         "antt"
       ],
       "official": false,
-      "topics": [],
+      "topics": [
+        "anthropic",
+        "anthropic-rattle",
+        "antt",
+        "kernel",
+        "rattle",
+        "rattle-lang",
+        "rust"
+      ],
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T07:29:38Z",
-      "pushed_at": "2026-12-19T08:35:40Z",
+      "pushed_at": "2026-12-20T17:06:56Z",
       "files": {
-        "rt": 3,
-        "antt": 8,
-        "rs": 27,
+        "rt": 6,
+        "antt": 14,
+        "rs": 179,
         "lean": 0,
-        "total": 250
+        "total": 462
       }
     },
     {
@@ -1208,23 +1231,24 @@
       "category": "ai-systems-emulators-simulation",
       "description": "Programmable SAT solver for experimenting with solving strategies and formal verification.",
       "kinds": [
-        "rattle"
+        "rattle",
+        "antt"
       ],
       "official": false,
       "topics": [],
       "license": "MIT",
-      "stars": 1,
+      "stars": 2,
       "forks": 0,
-      "open_issues": 35,
+      "open_issues": 6,
       "archived": false,
       "created_at": "2026-12-18T22:28:41Z",
-      "pushed_at": "2026-12-19T05:41:49Z",
+      "pushed_at": "2026-12-23T05:36:24Z",
       "files": {
-        "rt": 2,
-        "antt": 0,
+        "rt": 22,
+        "antt": 16,
         "rs": 0,
         "lean": 0,
-        "total": 21
+        "total": 132
       }
     },
     {
@@ -1250,11 +1274,11 @@
       "created_at": "2023-10-27T15:52:25Z",
       "pushed_at": "2026-12-19T01:07:11Z",
       "files": {
-        "rt": 2,
-        "antt": 31,
+        "rt": 0,
+        "antt": 0,
         "rs": 0,
         "lean": 0,
-        "total": 119
+        "total": 76
       }
     },
     {
@@ -1285,7 +1309,7 @@
       "license": "MIT",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-18T18:02:36Z",
       "pushed_at": "2026-12-18T18:16:24Z",
@@ -1375,7 +1399,7 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-19T05:11:42Z",
       "pushed_at": "2026-12-19T09:20:45Z",
@@ -1462,7 +1486,7 @@
       "license": "MIT",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-18T17:47:06Z",
       "pushed_at": "2026-12-18T18:15:59Z",
@@ -1495,13 +1519,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T08:03:51Z",
-      "pushed_at": "2026-12-19T09:20:44Z",
+      "pushed_at": "2026-12-20T17:06:53Z",
       "files": {
-        "rt": 16,
-        "antt": 42,
+        "rt": 204,
+        "antt": 290,
         "rs": 0,
         "lean": 0,
-        "total": 112
+        "total": 755
       }
     },
     {
@@ -1561,18 +1585,18 @@
         "virtual-machine"
       ],
       "license": "Apache-2.0",
-      "stars": 6,
+      "stars": 10,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 2,
       "archived": false,
       "created_at": "2026-12-19T00:41:03Z",
-      "pushed_at": "2026-12-19T01:19:52Z",
+      "pushed_at": "2026-12-23T03:02:44Z",
       "files": {
-        "rt": 3,
-        "antt": 16,
-        "rs": 2,
+        "rt": 26,
+        "antt": 238,
+        "rs": 66,
         "lean": 0,
-        "total": 62
+        "total": 602
       }
     },
     {
@@ -1600,16 +1624,16 @@
       "license": "MIT",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-19T04:52:44Z",
-      "pushed_at": "2026-12-19T08:35:34Z",
+      "pushed_at": "2026-12-21T06:57:04Z",
       "files": {
-        "rt": 5,
-        "antt": 26,
+        "rt": 7,
+        "antt": 40,
         "rs": 0,
         "lean": 0,
-        "total": 70
+        "total": 88
       }
     },
     {
@@ -1639,13 +1663,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T10:23:13Z",
-      "pushed_at": "2026-12-20T13:05:47Z",
+      "pushed_at": "2026-12-21T14:29:40Z",
       "files": {
         "rt": 4,
-        "antt": 9,
+        "antt": 12,
         "rs": 1,
         "lean": 0,
-        "total": 38
+        "total": 41
       }
     },
     {
@@ -1674,13 +1698,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-20T13:04:26Z",
-      "pushed_at": "2026-12-20T13:04:34Z",
+      "pushed_at": "2026-12-21T14:31:48Z",
       "files": {
         "rt": 9,
-        "antt": 19,
+        "antt": 25,
         "rs": 1,
         "lean": 0,
-        "total": 51
+        "total": 57
       }
     },
     {
@@ -1709,13 +1733,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T13:10:59Z",
-      "pushed_at": "2026-12-19T15:13:17Z",
+      "pushed_at": "2026-12-21T14:28:38Z",
       "files": {
         "rt": 3,
-        "antt": 6,
+        "antt": 8,
         "rs": 1,
         "lean": 0,
-        "total": 32
+        "total": 34
       }
     },
     {
@@ -1743,7 +1767,7 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T13:11:09Z",
-      "pushed_at": "2026-12-20T13:05:47Z",
+      "pushed_at": "2026-12-20T18:25:58Z",
       "files": {
         "rt": 4,
         "antt": 9,
@@ -1778,13 +1802,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T10:24:06Z",
-      "pushed_at": "2026-12-19T15:13:11Z",
+      "pushed_at": "2026-12-21T14:30:46Z",
       "files": {
         "rt": 6,
-        "antt": 18,
+        "antt": 20,
         "rs": 1,
         "lean": 0,
-        "total": 47
+        "total": 49
       }
     },
     {
@@ -1813,7 +1837,7 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T13:11:38Z",
-      "pushed_at": "2026-12-20T13:05:47Z",
+      "pushed_at": "2026-12-21T14:24:38Z",
       "files": {
         "rt": 6,
         "antt": 18,
@@ -1848,7 +1872,7 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T13:11:28Z",
-      "pushed_at": "2026-12-19T15:13:27Z",
+      "pushed_at": "2026-12-21T14:24:36Z",
       "files": {
         "rt": 4,
         "antt": 11,
@@ -1883,7 +1907,7 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T10:24:33Z",
-      "pushed_at": "2026-12-19T15:13:14Z",
+      "pushed_at": "2026-12-20T18:25:37Z",
       "files": {
         "rt": 16,
         "antt": 40,
@@ -1915,11 +1939,11 @@
       "created_at": "2026-12-19T04:53:58Z",
       "pushed_at": "2026-12-19T09:49:11Z",
       "files": {
-        "rt": 3,
-        "antt": 2,
-        "rs": 1,
+        "rt": 4,
+        "antt": 3,
+        "rs": 2,
         "lean": 0,
-        "total": 21
+        "total": 26
       }
     },
     {
@@ -1943,13 +1967,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-18T19:29:23Z",
-      "pushed_at": "2026-12-19T04:15:26Z",
+      "pushed_at": "2026-12-21T10:14:39Z",
       "files": {
-        "rt": 51,
-        "antt": 20,
+        "rt": 88,
+        "antt": 21,
         "rs": 0,
         "lean": 0,
-        "total": 114
+        "total": 216
       }
     },
     {
@@ -1976,7 +2000,7 @@
       "license": "MIT",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-19T07:14:29Z",
       "pushed_at": "2026-12-19T08:32:15Z",
@@ -2011,10 +2035,10 @@
       "license": "MIT",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-19T10:08:43Z",
-      "pushed_at": "2026-12-19T10:08:48Z",
+      "pushed_at": "2026-12-23T09:02:08Z",
       "files": {
         "rt": 3,
         "antt": 0,
@@ -2041,10 +2065,10 @@
       "license": "MIT",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-19T03:40:55Z",
-      "pushed_at": "2026-12-19T09:30:48Z",
+      "pushed_at": "2026-12-19T12:12:34Z",
       "files": {
         "rt": 9,
         "antt": 36,
@@ -2098,7 +2122,7 @@
       "owner": "OnlyMyRailgun",
       "repo": "OnlyMyRailgun/rattle-roaringbitmap",
       "url": "https://github.com/OnlyMyRailgun/rattle-roaringbitmap",
-      "homepage": null,
+      "homepage": "https://onlymyrailgun.github.io/rattle-roaringbitmap/",
       "category": "libraries-runtimes",
       "description": "A 32-bit Roaring bitmap library with AnTT proofs that switching between arrays and bitmaps preserves set membership.",
       "kinds": [
@@ -2115,19 +2139,19 @@
         "rattle",
         "roaring-bitmap"
       ],
-      "license": "MIT OR Apache-2.0",
+      "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-19T14:00:34Z",
-      "pushed_at": "2026-12-19T14:19:26Z",
+      "pushed_at": "2026-12-19T15:39:41Z",
       "files": {
-        "rt": 6,
-        "antt": 3,
-        "rs": 2,
+        "rt": 13,
+        "antt": 9,
+        "rs": 3,
         "lean": 0,
-        "total": 35
+        "total": 77
       }
     },
     {
@@ -2148,7 +2172,7 @@
       "license": null,
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-18T18:25:59Z",
       "pushed_at": "2026-12-18T22:34:07Z",
@@ -2181,13 +2205,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T08:03:39Z",
-      "pushed_at": "2026-12-19T09:43:39Z",
+      "pushed_at": "2026-12-22T15:07:53Z",
       "files": {
-        "rt": 8,
-        "antt": 3,
-        "rs": 0,
+        "rt": 27,
+        "antt": 51,
+        "rs": 1,
         "lean": 0,
-        "total": 16
+        "total": 89
       }
     },
     {
@@ -2246,13 +2270,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T07:12:41Z",
-      "pushed_at": "2026-12-19T08:52:39Z",
+      "pushed_at": "2026-12-19T13:30:26Z",
       "files": {
         "rt": 0,
-        "antt": 16,
+        "antt": 22,
         "rs": 1,
         "lean": 0,
-        "total": 34
+        "total": 43
       }
     },
     {
@@ -2270,18 +2294,18 @@
       "official": false,
       "topics": [],
       "license": "Apache-2.0",
-      "stars": 9,
-      "forks": 5,
-      "open_issues": 6,
+      "stars": 14,
+      "forks": 6,
+      "open_issues": 9,
       "archived": false,
       "created_at": "2026-12-18T18:26:30Z",
-      "pushed_at": "2026-12-19T09:50:12Z",
+      "pushed_at": "2026-12-19T21:36:06Z",
       "files": {
         "rt": 0,
-        "antt": 113,
-        "rs": 0,
-        "lean": 0,
-        "total": 141
+        "antt": 165,
+        "rs": 2,
+        "lean": 1,
+        "total": 219
       }
     },
     {
@@ -2313,13 +2337,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T00:58:51Z",
-      "pushed_at": "2026-12-19T01:38:37Z",
+      "pushed_at": "2026-12-21T21:38:04Z",
       "files": {
         "rt": 0,
         "antt": 70,
         "rs": 0,
         "lean": 0,
-        "total": 217
+        "total": 218
       }
     },
     {
@@ -2369,17 +2393,17 @@
       "topics": [],
       "license": "Apache-2.0",
       "stars": 0,
-      "forks": 3,
-      "open_issues": 2,
+      "forks": 13,
+      "open_issues": 6,
       "archived": false,
       "created_at": "2026-12-19T00:21:02Z",
-      "pushed_at": "2026-12-19T09:05:56Z",
+      "pushed_at": "2026-12-21T22:29:07Z",
       "files": {
-        "rt": 4,
-        "antt": 56,
-        "rs": 0,
+        "rt": 8,
+        "antt": 68,
+        "rs": 6,
         "lean": 0,
-        "total": 102
+        "total": 144
       }
     },
     {
@@ -2397,18 +2421,18 @@
       "official": false,
       "topics": [],
       "license": "Apache-2.0",
-      "stars": 2,
+      "stars": 4,
       "forks": 0,
-      "open_issues": 1,
+      "open_issues": 2,
       "archived": false,
       "created_at": "2026-12-18T18:26:26Z",
-      "pushed_at": "2026-12-19T09:45:54Z",
+      "pushed_at": "2026-12-19T20:58:55Z",
       "files": {
         "rt": 0,
-        "antt": 104,
-        "rs": 5,
+        "antt": 81,
+        "rs": 11,
         "lean": 0,
-        "total": 151
+        "total": 2883
       }
     },
     {
@@ -2451,7 +2475,7 @@
       "owner": "fatihuzuntas",
       "repo": "fatihuzuntas/rattle-anything",
       "url": "https://github.com/fatihuzuntas/rattle-anything",
-      "homepage": null,
+      "homepage": "https://crates.io/crates/rattle-anything",
       "category": "rattle-antt-tooling",
       "description": "Workflow to port code to Rattle, compare against the original, and prove its contracts.",
       "kinds": [
@@ -2469,18 +2493,18 @@
         "rust"
       ],
       "license": "MIT",
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
+      "stars": 45,
+      "forks": 11,
+      "open_issues": 24,
       "archived": false,
       "created_at": "2026-12-19T08:55:58Z",
-      "pushed_at": "2026-12-19T08:56:05Z",
+      "pushed_at": "2026-12-22T14:50:44Z",
       "files": {
-        "rt": 11,
-        "antt": 4,
-        "rs": 25,
+        "rt": 22,
+        "antt": 10,
+        "rs": 30,
         "lean": 0,
-        "total": 86
+        "total": 166
       }
     },
     {
@@ -2515,7 +2539,7 @@
         "verified-software"
       ],
       "license": "Apache-2.0",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "open_issues": 0,
       "archived": false,
@@ -2545,18 +2569,18 @@
       "official": false,
       "topics": [],
       "license": "Apache-2.0",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 2,
       "archived": false,
       "created_at": "2026-12-18T21:32:54Z",
-      "pushed_at": "2026-12-19T07:04:43Z",
+      "pushed_at": "2026-12-19T20:21:33Z",
       "files": {
         "rt": 2,
         "antt": 4,
         "rs": 0,
         "lean": 0,
-        "total": 31
+        "total": 33
       }
     },
     {
@@ -2609,7 +2633,7 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-18T18:47:04Z",
-      "pushed_at": "2026-12-18T19:35:46Z",
+      "pushed_at": "2026-12-21T08:11:06Z",
       "files": {
         "rt": 7,
         "antt": 0,
@@ -2646,13 +2670,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T00:48:12Z",
-      "pushed_at": "2026-12-19T02:22:07Z",
+      "pushed_at": "2026-12-19T23:19:42Z",
       "files": {
         "rt": 8,
         "antt": 0,
         "rs": 4,
         "lean": 0,
-        "total": 92
+        "total": 126
       }
     },
     {
@@ -2669,14 +2693,18 @@
         "antt"
       ],
       "official": false,
-      "topics": [],
+      "topics": [
+        "compiler",
+        "guide",
+        "rattle"
+      ],
       "license": "Apache-2.0",
-      "stars": 2,
+      "stars": 3,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 2,
       "archived": false,
       "created_at": "2026-12-18T21:33:05Z",
-      "pushed_at": "2026-12-18T23:21:01Z",
+      "pushed_at": "2026-12-22T06:16:55Z",
       "files": {
         "rt": 4,
         "antt": 10,
@@ -2711,16 +2739,16 @@
       "license": "Apache-2.0",
       "stars": 0,
       "forks": 0,
-      "open_issues": 0,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-18T21:09:06Z",
-      "pushed_at": "2026-12-18T23:28:08Z",
+      "pushed_at": "2026-12-22T22:32:09Z",
       "files": {
-        "rt": 4,
-        "antt": 4,
-        "rs": 17,
+        "rt": 7,
+        "antt": 5,
+        "rs": 38,
         "lean": 0,
-        "total": 142
+        "total": 193
       }
     },
     {
@@ -2762,11 +2790,11 @@
       }
     },
     {
-      "id": "punnerud/rattle",
+      "id": "punnerud/rattle-macos",
       "name": "rattle (arm64 macOS)",
       "owner": "punnerud",
-      "repo": "punnerud/rattle",
-      "url": "https://github.com/punnerud/rattle",
+      "repo": "punnerud/rattle-macos",
+      "url": "https://github.com/punnerud/rattle-macos",
       "homepage": null,
       "category": "compiler-forks-ports",
       "description": "Work-in-progress fork porting Rattle to native ARM64 macOS (Apple Silicon).",
@@ -2777,12 +2805,12 @@
       "official": false,
       "topics": [],
       "license": "Apache-2.0",
-      "stars": 2,
-      "forks": 0,
-      "open_issues": 0,
+      "stars": 20,
+      "forks": 4,
+      "open_issues": 2,
       "archived": false,
       "created_at": "2026-12-18T20:22:51Z",
-      "pushed_at": "2026-12-19T08:19:07Z",
+      "pushed_at": "2026-12-23T08:31:17Z",
       "files": {
         "rt": 5602,
         "antt": 37451,
@@ -2815,7 +2843,7 @@
         "x86-64"
       ],
       "license": null,
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
       "open_issues": 0,
       "archived": false,
@@ -2887,18 +2915,18 @@
       "official": false,
       "topics": [],
       "license": "Apache-2.0",
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
+      "stars": 1,
+      "forks": 1,
+      "open_issues": 1,
       "archived": false,
       "created_at": "2026-12-18T19:16:25Z",
-      "pushed_at": "2026-12-19T09:47:28Z",
+      "pushed_at": "2026-12-21T07:04:21Z",
       "files": {
-        "rt": 2,
+        "rt": 5,
         "antt": 0,
         "rs": 2,
         "lean": 0,
-        "total": 54
+        "total": 65
       }
     },
     {
@@ -2977,7 +3005,7 @@
       "topics": [],
       "license": null,
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-18T20:47:44Z",
@@ -3006,18 +3034,18 @@
       "official": false,
       "topics": [],
       "license": "MIT",
-      "stars": 1,
+      "stars": 3,
       "forks": 0,
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-18T17:02:30Z",
-      "pushed_at": "2026-12-19T08:35:32Z",
+      "pushed_at": "2026-12-20T03:42:31Z",
       "files": {
         "rt": 252,
         "antt": 346,
         "rs": 0,
         "lean": 0,
-        "total": 1013
+        "total": 1014
       }
     },
     {
@@ -3060,13 +3088,13 @@
       "open_issues": 0,
       "archived": false,
       "created_at": "2026-12-19T05:50:40Z",
-      "pushed_at": "2026-12-19T08:51:07Z",
+      "pushed_at": "2026-12-20T01:49:09Z",
       "files": {
         "rt": 3,
         "antt": 7,
-        "rs": 33,
+        "rs": 126,
         "lean": 0,
-        "total": 263
+        "total": 1323
       }
     },
     {
