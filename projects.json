@@ -609,6 +609,112 @@
       }
     },
     {
+      "id": "iluebbe/coilcsv",
+      "name": "coilcsv",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coilcsv",
+      "url": "https://github.com/iluebbe/coilcsv",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "CSV per RFC 4180, proved to read exactly the texts its specification calls CSV and to read back what it writes.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "csv",
+        "csv-parser",
+        "formal-verification",
+        "rattle"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T13:11:19Z",
+      "pushed_at": "2026-12-19T15:13:24Z",
+      "files": {
+        "rt": 4,
+        "antt": 10,
+        "rs": 1,
+        "lean": 0,
+        "total": 37
+      }
+    },
+    {
+      "id": "iluebbe/coilproto",
+      "name": "coilproto",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coilproto",
+      "url": "https://github.com/iluebbe/coilproto",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "Protocol Buffers wire format, proved to take exactly the messages its specification allows and to read back what it writes. Reads no `.proto` files and refuses groups.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "formal-verification",
+        "protobuf",
+        "protocol-buffers",
+        "rattle"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-20T13:04:26Z",
+      "pushed_at": "2026-12-20T13:04:35Z",
+      "files": {
+        "rt": 7,
+        "antt": 14,
+        "rs": 1,
+        "lean": 0,
+        "total": 44
+      }
+    },
+    {
+      "id": "iluebbe/coilson",
+      "name": "coilson",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coilson",
+      "url": "https://github.com/iluebbe/coilson",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "JSON per RFC 8259, with proved contracts that say which texts are read and as what tree, and that writing reads back.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "formal-verification",
+        "json",
+        "json-parser",
+        "rattle",
+        "rfc-8259"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T10:23:40Z",
+      "pushed_at": "2026-12-19T15:13:08Z",
+      "files": {
+        "rt": 6,
+        "antt": 22,
+        "rs": 2,
+        "lean": 0,
+        "total": 55
+      }
+    },
+    {
       "id": "relationalproof/parquet-rt",
       "name": "parquet-rt",
       "owner": "relationalproof",
@@ -1504,6 +1610,286 @@
         "rs": 0,
         "lean": 0,
         "total": 70
+      }
+    },
+    {
+      "id": "iluebbe/coilback",
+      "name": "coilback",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coilback",
+      "url": "https://github.com/iluebbe/coilback",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Hex and Base64 per RFC 4648, with a proved round trip and a strict Base64 decoder that takes only what the encoder writes.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "base64",
+        "encoding",
+        "formal-verification",
+        "hex",
+        "rattle"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 1,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T10:23:13Z",
+      "pushed_at": "2026-12-20T13:05:47Z",
+      "files": {
+        "rt": 4,
+        "antt": 9,
+        "rs": 1,
+        "lean": 0,
+        "total": 38
+      }
+    },
+    {
+      "id": "iluebbe/coilbig",
+      "name": "coilbig",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coilbig",
+      "url": "https://github.com/iluebbe/coilbig",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Integers of any size, signed and unsigned, proved to give the exact result, also for division, modular powers and decimal text. Multiplies by the school method.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "arbitrary-precision",
+        "bigint",
+        "formal-verification",
+        "rattle"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-20T13:04:26Z",
+      "pushed_at": "2026-12-20T13:04:34Z",
+      "files": {
+        "rt": 9,
+        "antt": 19,
+        "rs": 1,
+        "lean": 0,
+        "total": 51
+      }
+    },
+    {
+      "id": "iluebbe/coildate",
+      "name": "coildate",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coildate",
+      "url": "https://github.com/iluebbe/coildate",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Gregorian calendar dates with proved day numbering, weekdays, and ISO 8601 reading and writing.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "calendar",
+        "date",
+        "formal-verification",
+        "rattle"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T13:10:59Z",
+      "pushed_at": "2026-12-19T15:13:17Z",
+      "files": {
+        "rt": 3,
+        "antt": 6,
+        "rs": 1,
+        "lean": 0,
+        "total": 32
+      }
+    },
+    {
+      "id": "iluebbe/coildiff",
+      "name": "coildiff",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coildiff",
+      "url": "https://github.com/iluebbe/coildiff",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Myers' diff of two lists, proved to turn one into the other and that no edit script is shorter.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "diff",
+        "formal-verification",
+        "rattle"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 1,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T13:11:09Z",
+      "pushed_at": "2026-12-20T13:05:47Z",
+      "files": {
+        "rt": 4,
+        "antt": 9,
+        "rs": 1,
+        "lean": 0,
+        "total": 37
+      }
+    },
+    {
+      "id": "iluebbe/coilmend",
+      "name": "coilmend",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coilmend",
+      "url": "https://github.com/iluebbe/coilmend",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Reed-Solomon codes over bytes, as QR codes use them, with proved contracts for parity and for mending errors and gaps up to the code's limit.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "error-correction",
+        "formal-verification",
+        "rattle",
+        "reed-solomon"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T10:24:06Z",
+      "pushed_at": "2026-12-19T15:13:11Z",
+      "files": {
+        "rt": 6,
+        "antt": 18,
+        "rs": 1,
+        "lean": 0,
+        "total": 47
+      }
+    },
+    {
+      "id": "iluebbe/coilregex",
+      "name": "coilregex",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coilregex",
+      "url": "https://github.com/iluebbe/coilregex",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Regular expressions on bytes with a search that never backtracks, proved to find the first match and its longest end.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "formal-verification",
+        "rattle",
+        "regex",
+        "regular-expressions"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 1,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T13:11:38Z",
+      "pushed_at": "2026-12-20T13:05:47Z",
+      "files": {
+        "rt": 6,
+        "antt": 18,
+        "rs": 1,
+        "lean": 0,
+        "total": 48
+      }
+    },
+    {
+      "id": "iluebbe/coilroute",
+      "name": "coilroute",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coilroute",
+      "url": "https://github.com/iluebbe/coilroute",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Dijkstra's shortest paths, proved to return a route that exists and that none is cheaper. The running time is not proved.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "dijkstra",
+        "formal-verification",
+        "rattle",
+        "shortest-paths"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T13:11:28Z",
+      "pushed_at": "2026-12-19T15:13:27Z",
+      "files": {
+        "rt": 4,
+        "antt": 11,
+        "rs": 1,
+        "lean": 0,
+        "total": 38
+      }
+    },
+    {
+      "id": "iluebbe/coiltile",
+      "name": "coiltile",
+      "owner": "iluebbe",
+      "repo": "iluebbe/coiltile",
+      "url": "https://github.com/iluebbe/coiltile",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "QR code encoder proved to draw the standard's picture in the smallest version that fits, from which a specified reader gets the text back.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "formal-verification",
+        "qr-code",
+        "qrcode-generator",
+        "rattle"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-19T10:24:33Z",
+      "pushed_at": "2026-12-19T15:13:14Z",
+      "files": {
+        "rt": 16,
+        "antt": 40,
+        "rs": 2,
+        "lean": 0,
+        "total": 83
       }
     },
     {

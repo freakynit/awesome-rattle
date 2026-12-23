@@ -50,6 +50,9 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 
 ## Databases, Storage & Data Formats
 
+- [coilcsv](https://github.com/iluebbe/coilcsv) - CSV per RFC 4180, proved to read exactly the texts its specification calls CSV and to read back what it writes.
+- [coilproto](https://github.com/iluebbe/coilproto) - Protocol Buffers wire format, proved to take exactly the messages its specification allows and to read back what it writes. Reads no `.proto` files and refuses groups.
+- [coilson](https://github.com/iluebbe/coilson) - JSON per RFC 8259, with proved contracts that say which texts are read and as what tree, and that writing reads back.
 - [parquet-rt](https://github.com/relationalproof/parquet-rt) - Apache Parquet reader and writer with checked contracts, interoperability tests, and `arrow-rs` benchmarks.
 - [qedb](https://github.com/relationalproof/qedb) - Experimental SQL database with a B+ tree, WAL, snapshot isolation, and formally verified properties.
 - [rason](https://github.com/relationalproof/rason) - JSON parser and serializer with borrowed strings, typed derives, AnTT proofs for selected operations, and benchmarks.
@@ -85,6 +88,14 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 
 ## Libraries & Runtimes
 
+- [coilback](https://github.com/iluebbe/coilback) - Hex and Base64 per RFC 4648, with a proved round trip and a strict Base64 decoder that takes only what the encoder writes.
+- [coilbig](https://github.com/iluebbe/coilbig) - Integers of any size, signed and unsigned, proved to give the exact result, also for division, modular powers and decimal text. Multiplies by the school method.
+- [coildate](https://github.com/iluebbe/coildate) - Gregorian calendar dates with proved day numbering, weekdays, and ISO 8601 reading and writing.
+- [coildiff](https://github.com/iluebbe/coildiff) - Myers' diff of two lists, proved to turn one into the other and that no edit script is shorter.
+- [coilmend](https://github.com/iluebbe/coilmend) - Reed-Solomon codes over bytes, as QR codes use them, with proved contracts for parity and for mending errors and gaps up to the code's limit.
+- [coilregex](https://github.com/iluebbe/coilregex) - Regular expressions on bytes with a search that never backtracks, proved to find the first match and its longest end.
+- [coilroute](https://github.com/iluebbe/coilroute) - Dijkstra's shortest paths, proved to return a route that exists and that none is cheaper. The running time is not proved.
+- [coiltile](https://github.com/iluebbe/coiltile) - QR code encoder proved to draw the standard's picture in the smallest version that fits, from which a specified reader gets the text back.
 - [gjc-rattle](https://github.com/yazzang-homelab/gjc-rattle) - Formally verified AVX2 SIMD hot paths for `gajae-code`, benchmarked against Bun/TS and Rust.
 - [otp-rattle](https://github.com/jaher/otp-rattle) - Erlang/OTP core runtime and behaviours modelled and proved in AnTT.
 - [ratterm](https://github.com/KakiGit/ratterm) - `crossterm`-style terminal I/O library for Rattle.
