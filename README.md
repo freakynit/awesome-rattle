@@ -146,6 +146,7 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 ## Libraries & Runtimes
 
 - [anbani](https://github.com/anbani/anbani) - Georgian alphabet and language toolkit including a verified Rattle/AnTT package (`packages/rattle/anbani`).
+- [argsmith](https://github.com/freakynit/argsmith) - Command-line argument parser for Rattle with flags, typed values, subcommands, and generated help.
 - [base32-rattle](https://github.com/jiayaoqijia/base32-rattle) - Base32 encoder/decoder in eleven alphabets with AnTT proofs.
 - [beads_rattle](https://github.com/Dicklesworthstone/beads_rattle) - Rattle port of `beads_rust` (`br`) with AnTT specs proved per command and differential tests against `br`.
 - [clasp](https://github.com/clasp-rt/clasp) - Experimental zero-dependency, formally verified CLI argument parser for Rattle (static and dynamic APIs).
@@ -166,7 +167,6 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 - [rally](https://github.com/KiwiPopLLC/rally) - Command-line argument parsing and help generation library for Rattle.
 - [rastro](https://github.com/KiwiPopLLC/rastro) - Structured events and spans library for tracing Rattle programs.
 - [ratterm](https://github.com/KakiGit/ratterm) - `crossterm`-style terminal I/O library for Rattle.
-- [rattle-args](https://github.com/freakynit/rattle-args) - A small command-line argument parser library for Rattle (crate `rattle_args`), written in Rattle's Rust dialect with proved memory safety and no functional contracts.
 - [rattle-hangul](https://github.com/kmsk99/rattle-hangul) - Formally verified Korean (Hangul) utilities ported from `toss/es-hangul`.
 - [rattle-libs](https://github.com/johnpyp/rattle-libs) - Monorepo of standalone Rattle libraries, command-line tools, and examples built with Bazel.
 - [rattle-queue](https://github.com/MacHatter1/rattle-queue) - Experimental in-memory queue with expiring leases and checked per-job receipt contracts.

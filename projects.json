@@ -3,7 +3,7 @@
   "title": "Awesome Rattle",
   "description": "A curated list of open-source projects written in Rattle (.rt) and formal verification work written in AnTT (.antt), Anthropic's Rust-like dependently typed systems language and proof assistant released on December 17, 2026.",
   "disclaimer": "Unofficial list, not affiliated with or endorsed by Anthropic. Upstream marks Rattle and AnTT as an unaudited, unmaintained research preview with known holes—do not use in production.",
-  "updated_at": "2026-12-23T09:14:24Z",
+  "updated_at": "2026-12-23T13:18:41Z",
   "website": "https://awesome-rattle.pagey.site/",
   "categories": [
     {
@@ -3706,6 +3706,41 @@
       }
     },
     {
+      "id": "freakynit/argsmith",
+      "name": "argsmith",
+      "owner": "freakynit",
+      "repo": "freakynit/argsmith",
+      "url": "https://github.com/freakynit/argsmith",
+      "homepage": null,
+      "category": "libraries-runtimes",
+      "description": "Command-line argument parser for Rattle with flags, typed values, subcommands, and generated help.",
+      "kinds": [
+        "rattle"
+      ],
+      "official": false,
+      "topics": [
+        "argument-parser",
+        "cli",
+        "command-line",
+        "rattle",
+        "rust-dialect"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "archived": false,
+      "created_at": "2026-12-19T10:08:43Z",
+      "pushed_at": "2026-12-23T13:18:31Z",
+      "files": {
+        "rt": 3,
+        "antt": 0,
+        "rs": 0,
+        "lean": 0,
+        "total": 11
+      }
+    },
+    {
       "id": "jiayaoqijia/base32-rattle",
       "name": "base32-rattle",
       "owner": "jiayaoqijia",
@@ -4404,41 +4439,6 @@
         "rs": 0,
         "lean": 0,
         "total": 6
-      }
-    },
-    {
-      "id": "freakynit/rattle-args",
-      "name": "rattle-args",
-      "owner": "freakynit",
-      "repo": "freakynit/rattle-args",
-      "url": "https://github.com/freakynit/rattle-args",
-      "homepage": null,
-      "category": "libraries-runtimes",
-      "description": "A small command-line argument parser library for Rattle (crate `rattle_args`), written in Rattle's Rust dialect with proved memory safety and no functional contracts.",
-      "kinds": [
-        "rattle"
-      ],
-      "official": false,
-      "topics": [
-        "argument-parser",
-        "cli",
-        "command-line",
-        "rattle",
-        "rust-dialect"
-      ],
-      "license": "MIT",
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 1,
-      "archived": false,
-      "created_at": "2026-12-19T10:08:43Z",
-      "pushed_at": "2026-12-23T09:02:08Z",
-      "files": {
-        "rt": 3,
-        "antt": 0,
-        "rs": 0,
-        "lean": 0,
-        "total": 10
       }
     },
     {
