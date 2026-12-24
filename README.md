@@ -38,6 +38,7 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 - [merm](https://github.com/apenugon/merm) - Zero-browser Mermaid-to-SVG engine in a static Rattle binary with AnTT-proved XML escaping.
 - [music-box-tracker](https://github.com/IndyWH/music-box-tracker) - Four-channel Amiga-style ProTracker MOD music tracker for Linux with an AnTT-proved Rattle audio core and Rust UI.
 - [qoi-rattle](https://github.com/zhao0112/qoi-rattle) - Formally verified QOI 1.0 lossless image codec in Rattle and AnTT.
+- [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - Single-player Doom port with a Rattle core proved free of panics and undefined behaviour, proofs of twelve game rules, and comparison tests against Chocolate Doom.
 - [rattle-png](https://github.com/image-rt/rattle-png) - Standalone RGB8/RGBA8 PNG codec with AnTT-verified scanline filters, CRC-32, SIMD Paeth, and experimental parallel DEFLATE.
 - [rattlecraft](https://github.com/codejunkie99/rattlecraft) - Layered photo editor with a Rattle core, AnTT proofs, and a Rust/GPU UI plus MCP support.
 - [rattleform](https://github.com/Rito-w/rattleform) - Headless 3D solid-modeling and CPU rendering engine for AI agents in Rattle with GLB export.
