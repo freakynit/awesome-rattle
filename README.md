@@ -36,7 +36,9 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 - [lanternwold](https://github.com/mikamika06/lanternwold) - Voxel game built with Rattle playable in the browser with a native build.
 - [libultrahdr-rattle](https://github.com/Enter-tainer/libultrahdr-rattle) - Ultra HDR JPEG codec library rewritten in Rattle with compiler-checked AnTT proofs.
 - [merm](https://github.com/apenugon/merm) - Zero-browser Mermaid-to-SVG engine in a static Rattle binary with AnTT-proved XML escaping.
+- [moviepy-rattle](https://github.com/apenugon/moviepy-rattle) - Rattle motion graphics compositor that renders `.comp` scripts to animated GIFs, PNG keyframes, and Y4M video without FFmpeg.
 - [music-box-tracker](https://github.com/IndyWH/music-box-tracker) - Four-channel Amiga-style ProTracker MOD music tracker for Linux with an AnTT-proved Rattle audio core and Rust UI.
+- [pbr-rattle](https://github.com/apenugon/pbr-rattle) - Deterministic procedural PBR texture generator in Rattle with AnTT proofs for texture dimensions and pixel bounds.
 - [qoi-rattle](https://github.com/zhao0112/qoi-rattle) - Formally verified QOI 1.0 lossless image codec in Rattle and AnTT.
 - [RattlDOOM](https://github.com/SuarezPM/RattlDOOM) - Single-player Doom port with a Rattle core proved free of panics and undefined behaviour, proofs of twelve game rules, and comparison tests against Chocolate Doom.
 - [rattle-png](https://github.com/image-rt/rattle-png) - Standalone RGB8/RGBA8 PNG codec with AnTT-verified scanline filters, CRC-32, SIMD Paeth, and experimental parallel DEFLATE.
@@ -49,6 +51,7 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 - [sculta-rattle](https://github.com/ShuaixinHuang/sculta-rattle) - Open-source parametric 3D modeling engine built with Rattle and an MCP interface for AI-assisted CAD.
 - [termforge-rattle](https://github.com/KakiGit/termforge-rattle) - Pure-Rattle terminal 3D software-rasterizer demo.
 - [termpire-rattle](https://github.com/KakiGit/termpire-rattle) - Pure-Rattle terminal auto-playing bullet-heaven survivor demo.
+- [vhs-rattle](https://github.com/apenugon/vhs-rattle) - Rattle compiler for `.tape` terminal demos that produces animated GIFs, SVGs, and PNG keyframes without Chromium.
 - [zerochrome](https://github.com/codejunkie99/zerochrome) - Experimental zero-browser programmatic video engine in Rattle with AnTT proofs.
 
 ## Web, Networking & Async Runtimes
@@ -77,6 +80,7 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 - [fst-rattle](https://github.com/jiayaoqijia/fst-rattle) - Ordered byte-string maps/sets (FST) in Rattle with AnTT proofs.
 - [JomoDB_rattle](https://github.com/ryogrid/JomoDB_rattle) - Embedded transactional key-value store ported from C++23 JomoDB to Rattle with AnTT proofs.
 - [lemmadb](https://github.com/reachjalil/lemmadb) - Small PostgreSQL-compatible database with a Rattle core proved against AnTT contracts.
+- [markitdown-rattle](https://github.com/apenugon/markitdown-rattle) - Document-to-Markdown CLI and stdio MCP server written in Rattle with AnTT proofs for ZIP expansion and XML entity guards.
 - [parquet-rt](https://github.com/relationalproof/parquet-rt) - Apache Parquet reader and writer with checked contracts, interoperability tests, and `arrow-rs` benchmarks.
 - [qedb](https://github.com/relationalproof/qedb) - Experimental SQL database with a B+ tree, WAL, snapshot isolation, and formally verified properties.
 - [rason](https://github.com/relationalproof/rason) - JSON parser and serializer with borrowed strings, typed derives, AnTT proofs for selected operations, and benchmarks.
@@ -203,6 +207,7 @@ Tooling repositories that themselves contain `.rt` and/or `.antt` code or fixtur
 
 - [hiss](https://github.com/mikamika06/hiss) - Unofficial Cargo-like build tool prototype for Rattle.
 - [ij-rattle](https://github.com/jonnyzzz/ij-rattle) - Unofficial Rattle and AnTT plugin for IntelliJ-based IDEs and source of Ratchet IDE.
+- [maraca](https://github.com/apenugon/maraca) - Package manager, native build driver, and proof auditor for Rattle and AnTT with a verified example crate.
 - [proofline](https://github.com/Maokami/proofline) - Neovim plugin and resolver for navigating between Rattle contracts and AnTT proofs.
 - [rat](https://github.com/querygraph/rat) - Package manager for Rattle that checks versions against contracts.
 - [rattle-anything](https://github.com/fatihuzuntas/rattle-anything) - Workflow to port code to Rattle, compare against the original, and prove its contracts.
