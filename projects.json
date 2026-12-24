@@ -3,7 +3,7 @@
   "title": "Awesome Rattle",
   "description": "A curated list of open-source projects written in Rattle (.rt) and formal verification work written in AnTT (.antt), Anthropic's Rust-like dependently typed systems language and proof assistant released on December 17, 2026.",
   "disclaimer": "Unofficial list, not affiliated with or endorsed by Anthropic. Upstream marks Rattle and AnTT as an unaudited, unmaintained research preview with known holes—do not use in production.",
-  "updated_at": "2026-12-24T05:13:36Z",
+  "updated_at": "2026-12-24T10:00:40Z",
   "website": "https://awesome-rattle.pagey.site/",
   "categories": [
     {
@@ -336,6 +336,49 @@
       }
     },
     {
+      "id": "apenugon/moviepy-rattle",
+      "name": "moviepy-rattle",
+      "owner": "apenugon",
+      "repo": "apenugon/moviepy-rattle",
+      "url": "https://github.com/apenugon/moviepy-rattle",
+      "homepage": "https://maraca.dev/#/seeds/moviepy_rattle",
+      "category": "graphics-rendering-media",
+      "description": "Rattle motion graphics compositor that renders `.comp` scripts to animated GIFs, PNG keyframes, and Y4M video without FFmpeg.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "cli",
+        "formal-verification",
+        "gif",
+        "motion-graphics",
+        "moviepy",
+        "rattle",
+        "rattle-lang",
+        "static-binary",
+        "video-compositor",
+        "video-editing",
+        "y4m",
+        "zero-dependencies"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-23T23:03:08Z",
+      "pushed_at": "2026-12-24T09:49:40Z",
+      "files": {
+        "rt": 10,
+        "antt": 3,
+        "rs": 0,
+        "lean": 0,
+        "total": 33
+      }
+    },
+    {
       "id": "IndyWH/music-box-tracker",
       "name": "music-box-tracker",
       "owner": "IndyWH",
@@ -363,6 +406,53 @@
         "rs": 8,
         "lean": 0,
         "total": 152
+      }
+    },
+    {
+      "id": "apenugon/pbr-rattle",
+      "name": "pbr-rattle",
+      "owner": "apenugon",
+      "repo": "apenugon/pbr-rattle",
+      "url": "https://github.com/apenugon/pbr-rattle",
+      "homepage": "https://maraca.dev/#/seeds/pbr_rattle",
+      "category": "graphics-rendering-media",
+      "description": "Deterministic procedural PBR texture generator in Rattle with AnTT proofs for texture dimensions and pixel bounds.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "cli",
+        "deterministic",
+        "formal-verification",
+        "gamedev",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "normal-map",
+        "pbr",
+        "procedural-generation",
+        "procedural-textures",
+        "rattle",
+        "rattle-lang",
+        "static-binary",
+        "textures",
+        "zero-dependencies"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-23T20:34:19Z",
+      "pushed_at": "2026-12-24T09:48:00Z",
+      "files": {
+        "rt": 8,
+        "antt": 3,
+        "rs": 0,
+        "lean": 0,
+        "total": 27
       }
     },
     {
@@ -777,6 +867,52 @@
         "rs": 0,
         "lean": 0,
         "total": 8
+      }
+    },
+    {
+      "id": "apenugon/vhs-rattle",
+      "name": "vhs-rattle",
+      "owner": "apenugon",
+      "repo": "apenugon/vhs-rattle",
+      "url": "https://github.com/apenugon/vhs-rattle",
+      "homepage": "https://maraca.dev/#/seeds/vhs_rattle",
+      "category": "graphics-rendering-media",
+      "description": "Rattle compiler for `.tape` terminal demos that produces animated GIFs, SVGs, and PNG keyframes without Chromium.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "cli",
+        "demo",
+        "formal-verification",
+        "gif",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "rattle",
+        "rattle-lang",
+        "screencast",
+        "static-binary",
+        "terminal",
+        "terminal-recorder",
+        "vhs",
+        "zero-dependencies"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-23T20:02:18Z",
+      "pushed_at": "2026-12-24T09:57:11Z",
+      "files": {
+        "rt": 13,
+        "antt": 3,
+        "rs": 0,
+        "lean": 0,
+        "total": 38
       }
     },
     {
@@ -1551,6 +1687,55 @@
         "rs": 69,
         "lean": 0,
         "total": 623
+      }
+    },
+    {
+      "id": "apenugon/markitdown-rattle",
+      "name": "markitdown-rattle",
+      "owner": "apenugon",
+      "repo": "apenugon/markitdown-rattle",
+      "url": "https://github.com/apenugon/markitdown-rattle",
+      "homepage": "https://maraca.dev/#/seeds/markitdown_rattle",
+      "category": "databases-storage-data-formats",
+      "description": "Document-to-Markdown CLI and stdio MCP server written in Rattle with AnTT proofs for ZIP expansion and XML entity guards.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "ai-agents",
+        "cli",
+        "document-converter",
+        "docx",
+        "formal-verification",
+        "llm",
+        "markdown",
+        "markitdown",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pdf-to-markdown",
+        "pptx",
+        "rattle",
+        "rattle-lang",
+        "static-binary",
+        "xlsx",
+        "zero-dependencies"
+      ],
+      "license": "Apache-2.0",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-23T23:02:11Z",
+      "pushed_at": "2026-12-24T07:27:30Z",
+      "files": {
+        "rt": 14,
+        "antt": 3,
+        "rs": 0,
+        "lean": 0,
+        "total": 37
       }
     },
     {
@@ -5281,6 +5466,48 @@
         "rs": 0,
         "lean": 0,
         "total": 294
+      }
+    },
+    {
+      "id": "apenugon/maraca",
+      "name": "maraca",
+      "owner": "apenugon",
+      "repo": "apenugon/maraca",
+      "url": "https://github.com/apenugon/maraca",
+      "homepage": "https://maraca.dev",
+      "category": "rattle-antt-tooling",
+      "description": "Package manager, native build driver, and proof auditor for Rattle and AnTT with a verified example crate.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "antt",
+        "build-system",
+        "dependent-types",
+        "formal-verification",
+        "mcp-server",
+        "package-manager",
+        "rattle",
+        "rattle-lang",
+        "rust",
+        "systems-programming",
+        "verified-software"
+      ],
+      "license": "Apache-2.0",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 3,
+      "archived": false,
+      "created_at": "2026-12-19T05:11:33Z",
+      "pushed_at": "2026-12-24T07:13:07Z",
+      "files": {
+        "rt": 1,
+        "antt": 2,
+        "rs": 24,
+        "lean": 0,
+        "total": 43
       }
     },
     {
