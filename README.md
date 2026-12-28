@@ -79,6 +79,7 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 ## Web, Networking & Async Runtimes
 
 - [akashi](https://github.com/relationalproof/akashi) - Experimental HTTP framework with a formally verified radix router and HTTP/1.1 parsing primitives.
+- [cascabel](https://github.com/jsl/cascabel) - Experimental web framework with typed routes, forms and WebSockets, plus libraries with proved contracts for JSON, money and dates, and for CSV, PDF and XLSX export.
 - [chigwell/rattlex-html-entities](https://github.com/chigwell/rattlex-html-entities) - HTML entity decoding/encoding library in Rattlex for the `rxmd` ecosystem.
 - [chigwell/rattlex-html-escape](https://github.com/chigwell/rattlex-html-escape) - HTML escaping library in Rattlex for the `rxmd` ecosystem.
 - [chigwell/rattlex-httpx](https://github.com/chigwell/rattlex-httpx) - HTTP client for Rattlex with sync/async APIs, HTTPS, HTTP/2, streaming, and JSON.
@@ -351,7 +352,6 @@ Tooling repositories that themselves contain `.rt` and/or `.antt` code or fixtur
 - [archiet-guard](https://github.com/Archiet-Ltd/archiet-guard) - Requirements traceability tool for Rattle that identifies requirements lacking contracts or tests.
 - [baby-rattle-types](https://github.com/punnerud/baby-rattle-types) - Multi-language comment-based numeric type and proof checker backed by AnTT and Rattle verification crates.
 - [cargo-antt](https://github.com/GavinRay97/cargo-antt) - Formal verification tool for safe Rust using Aeneas and AnTT dependent type theory with Rust-native contracts.
-- [cascabel](https://github.com/jsl/cascabel) - An experimental Rattle monorepo for building software with checkable contracts. Home to the Cascabel web framework, Shed package manager, reusable libraries, and tools for inspecting contracts and verifying builds.
 - [Charmer](https://github.com/Tracework1/Charmer) - Cross-platform Node.js preflight checker for auditing Rattle contracts without installing the full Linux compiler.
 - [checker](https://github.com/openrattle-base/checker) - L0 bounded contract checker, openrattle CLI and proof-receipt format. Not the Rattle compiler; a receipt is not a proof.
 - [chigwell/cookiecutter-rattlex-package](https://github.com/chigwell/cookiecutter-rattlex-package) - Cookiecutter template generating Rattlex libraries with contracts, tests, and `rpack` dependencies.
