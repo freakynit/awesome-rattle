@@ -361,6 +361,7 @@ Tooling repositories that themselves contain `.rt` and/or `.antt` code or fixtur
 - [maraca](https://github.com/apenugon/maraca) - Package manager, native build driver, and proof auditor for Rattle and AnTT with a verified example crate.
 - [port-to-rattle-anything](https://github.com/NicolasBecasAzagra/port-to-rattle-anything) - Unofficial agent skill for porting programs to Rattle, comparing behavior, and proving contracts.
 - [PyRattle](https://github.com/QuicqDev/PyRattle) - Run compiled Rattle programs from Python using text or JSON over standard I/O.
+- [rack](https://github.com/rattlerack/rack) - Package manager and build tool with a prebuilt toolchain for x86-64 Linux and Macs (Apple silicon, macOS 27 or later), and a registry that checks proofs (experimental).
 - [rat](https://github.com/querygraph/rat) - Package manager for Rattle that checks versions against contracts.
 - [rattle-agent](https://github.com/wantedvikas/rattle-agent) - GitHub Codespaces setup and Claude Code skill for running Rattle and writing AnTT proofs.
 - [rattle-anything](https://github.com/fatihuzuntas/rattle-anything) - Workflow to port code to Rattle, compare against the original, and prove its contracts.
