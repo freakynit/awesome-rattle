@@ -3,7 +3,7 @@
   "title": "Awesome Rattle",
   "description": "A curated list of open-source projects written in Rattle (.rt) and formal verification work written in AnTT (.antt), Anthropic's Rust-like dependently typed systems language and proof assistant released on December 17, 2026.",
   "disclaimer": "Unofficial list, not affiliated with or endorsed by Anthropic. Upstream marks Rattle and AnTT as an unaudited, unmaintained research preview with known holes—do not use in production.",
-  "updated_at": "2026-12-27T08:50:02Z",
+  "updated_at": "2026-12-28T12:27:09Z",
   "website": "https://awesome-rattle.pagey.site/",
   "categories": [
     {
@@ -11013,6 +11013,45 @@
         "rs": 0,
         "lean": 0,
         "total": 243
+      }
+    },
+    {
+      "id": "rattlerack/rack",
+      "name": "rack",
+      "owner": "rattlerack",
+      "repo": "rattlerack/rack",
+      "url": "https://github.com/rattlerack/rack",
+      "homepage": "https://rattlerack.com",
+      "category": "rattle-antt-tooling",
+      "description": "Package manager and build tool with a prebuilt toolchain for x86-64 Linux and Macs (Apple silicon, macOS 27 or later), and a registry that checks proofs (experimental).",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "build-tool",
+        "cli",
+        "formal-verification",
+        "package-manager",
+        "proof",
+        "rattle",
+        "rattle-lang",
+        "rattle-language"
+      ],
+      "license": "Apache-2.0",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-23T20:28:30Z",
+      "pushed_at": "2026-12-28T12:14:57Z",
+      "files": {
+        "rt": 14,
+        "antt": 36,
+        "rs": 318,
+        "lean": 39,
+        "total": 1186
       }
     },
     {
