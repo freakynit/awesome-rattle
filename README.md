@@ -116,6 +116,7 @@ Website: [https://awesome-rattle.pagey.site/](https://awesome-rattle.pagey.site/
 - [borsh-rattle](https://github.com/jiayaoqijia/borsh-rattle) - Borsh binary serialization format in Rattle, proved to have a canonical encoding per value.
 - [cap](https://github.com/zerosize-dev/cap) - Verified RFC 8259 JSON parser in Rattle with hand-written AVX-512 kernels checked by AnTT.
 - [chigwell/rattle-json](https://github.com/chigwell/rattle-json) - JSON reader, searcher, editor, and writer for Rattlex.
+- [clamp](https://github.com/mansoor-mamnoon/clamp) - Extractor for untrusted zip, tar and gzip files, with contracts for path containment, link targets and output size. Name clashes are tested, not proved.
 - [coilcsv](https://github.com/iluebbe/coilcsv) - CSV per RFC 4180, proved to read exactly the texts its specification calls CSV and to read back what it writes.
 - [coilproto](https://github.com/iluebbe/coilproto) - Protocol Buffers wire format, proved to take exactly the messages its specification allows and to read back what it writes. Reads no `.proto` files and refuses groups.
 - [coilson](https://github.com/iluebbe/coilson) - JSON per RFC 8259, with proved contracts that say which texts are read and as what tree, and that writing reads back.
