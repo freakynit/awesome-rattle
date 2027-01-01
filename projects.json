@@ -3,7 +3,7 @@
   "title": "Awesome Rattle",
   "description": "A curated list of open-source projects written in Rattle (.rt) and formal verification work written in AnTT (.antt), Anthropic's Rust-like dependently typed systems language and proof assistant released on December 17, 2026.",
   "disclaimer": "Unofficial list, not affiliated with or endorsed by Anthropic. Upstream marks Rattle and AnTT as an unaudited, unmaintained research preview with known holes—do not use in production.",
-  "updated_at": "2026-12-28T21:05:01Z",
+  "updated_at": "2026-12-31T22:49:16Z",
   "website": "https://awesome-rattle.pagey.site/",
   "categories": [
     {
@@ -2984,6 +2984,57 @@
         "rs": 0,
         "lean": 0,
         "total": 45
+      }
+    },
+    {
+      "id": "mansoor-mamnoon/clamp",
+      "name": "clamp",
+      "owner": "mansoor-mamnoon",
+      "repo": "mansoor-mamnoon/clamp",
+      "url": "https://github.com/mansoor-mamnoon/clamp",
+      "homepage": null,
+      "category": "databases-storage-data-formats",
+      "description": "Extractor for untrusted zip, tar and gzip files, with contracts for path containment, link targets and output size. Name clashes are tested, not proved.",
+      "kinds": [
+        "rattle",
+        "antt"
+      ],
+      "official": false,
+      "topics": [
+        "ai-agents",
+        "archive",
+        "claude-code",
+        "cli",
+        "command-line-tool",
+        "compression",
+        "cybersecurity",
+        "formal-verification",
+        "gzip",
+        "linux",
+        "path-traversal",
+        "rattle",
+        "security",
+        "security-tools",
+        "supply-chain-security",
+        "tar",
+        "unzip",
+        "windows",
+        "zip",
+        "zip-slip"
+      ],
+      "license": "MIT",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "archived": false,
+      "created_at": "2026-12-31T21:19:26Z",
+      "pushed_at": "2026-12-31T22:28:30Z",
+      "files": {
+        "rt": 50,
+        "antt": 137,
+        "rs": 0,
+        "lean": 0,
+        "total": 268
       }
     },
     {
